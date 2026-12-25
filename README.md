@@ -22,7 +22,8 @@ This project analyses employee attrition (employees leaving an organisation) usi
 
 - 1,470 employee records and 35 columns
 - Fictional data created by IBM data scientists
-- The raw CSV is not included in this repository. Download it from the link above.
+- The raw CSV is not uploaded separately; the `.pbix` file contains an imported copy of the data.
+- License: [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/) (database) and [Database Contents License](https://opendatacommons.org/licenses/dbcl/1-0/) (contents).
 
 ## Key Metrics
 | Metric | Value |
