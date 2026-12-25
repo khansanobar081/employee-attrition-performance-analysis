@@ -36,9 +36,22 @@ This project analyses employee attrition (employees leaving an organisation) usi
 
 ## Dashboard Pages
 1. **Overview:** KPI cards, department charts and a department slicer
-2. **Demographics:** attrition by gender, age group and marital status
+2. **Demographics:** attrition count and attrition rate by gender, age group and marital status
 3. **Performance:** scatter chart of monthly income versus performance rating
 4. **Employee Details:** employee-level table with department drill-through
+## Dashboard Preview
+
+### 1. Overview
+![Overview dashboard](Screenshots/01_Overview.png)
+
+### 2. Demographics
+![Demographics dashboard](Screenshots/02_Demographics.png)
+
+### 3. Performance
+![Performance dashboard](Screenshots/03_Performance.png)
+
+### 4. Employee Details
+![Employee details page](Screenshots/04_Employee_Details.png)
 
 ## Key Findings
 - Sales has the highest department attrition rate (20.63%).
