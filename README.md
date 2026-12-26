@@ -75,3 +75,9 @@ These findings are descriptive. They show differences between groups, not the ca
 ## Author
 **Sanobar**
 Third Year B.Sc. Information Technology
+
+## Project Demo Video
+
+A demonstration of the Employee Attrition and Performance Analysis Power BI dashboard.
+
+[Watch Project Demo Video](https://drive.google.com/file/d/1bS6f5hX3bSjkyLRrCNl1U1TyfxTHJjNw/view?usp=sharing)
